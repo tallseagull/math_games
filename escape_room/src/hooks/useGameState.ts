@@ -54,9 +54,18 @@ export function useGameState() {
 
       if (correct) {
         playCheerSound();
+        setCompletedSteps((prev) => new Set(prev).add(currentStep));
+
+        const isFinalTask = currentStep >= TASKS.length;
+        if (isFinalTask) {
+          setPhase('finale');
+          setFeedback('idle');
+          setCelebrationStep(null);
+          return;
+        }
+
         setCelebrationStep(currentStep);
         setFeedback('correct');
-        setCompletedSteps((prev) => new Set(prev).add(currentStep));
       } else {
         setFeedback('wrong');
       }

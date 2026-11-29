@@ -40,7 +40,11 @@ function App() {
   }
 
   if (!currentTask) {
-    return null;
+    return (
+      <div className="app">
+        <FinaleScreen />
+      </div>
+    );
   }
 
   return (

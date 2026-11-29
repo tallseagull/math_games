@@ -7,6 +7,7 @@ import task5Img from '../assets/tasks/task5.png';
 import task6Img from '../assets/tasks/task6.jpeg';
 import task8aImg from '../assets/tasks/task8a.png';
 import task8bImg from '../assets/tasks/task8b.png';
+import lockImg from '../assets/decorations/lock.png';
 
 export const TASKS: Task[] = [
   {
@@ -156,6 +157,19 @@ export const TASKS: Task[] = [
     image: task3Img,
     acceptedAnswers: ['נרקוד'],
     hint: 'עתיד = מה שעוד יקרה...',
+  },
+  {
+    id: 13,
+    title: 'שוברים את הקוד!',
+    questionLines: [
+      'המנעול עדיין סגור!',
+      'כתבו את קסם הפתיחה כדי לצאת לחופש הגדול:',
+    ],
+    image: lockImg,
+    acceptedAnswers: ['abracadabra', 'abra cadabra', 'אברה קדברה'],
+    inputDir: 'ltr',
+    inputPlaceholder: 'הקסם באנגלית',
+    hint: 'קסם מפורסם באנגלית שמתחיל ב־abra...',
   },
 ];
 
